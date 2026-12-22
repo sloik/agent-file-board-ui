@@ -35,7 +35,7 @@
     "diagrams:signing": "node scripts/build_signing_diagrams.js"
   },
   "devDependencies": {
-    "@noble/curves": "2.4.0",
+    "@noble/curves": "2.5.2",
     "@openuidev/react-lang": "1.0.2",
     "dompurify": "3.4.17",
     "esbuild": "0.28.2",
